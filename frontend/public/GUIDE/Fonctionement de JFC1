@@ -1,0 +1,41 @@
+FONCTIONEMENT DU SITE JFC1 :
+
+INPUT :
+    -Phosphate humide
+    -Acide sulfurique
+    -Eau brute
+    -[Vapeur basse pression, énergie electrique, air de service, floculant, anti-mousse, eau de mer]
+
+OUTPUT :
+    -Acide phosphorique
+
+
+Objectif du site : la création de l'acide phosphorique afin de fabriquer de l'engrais DAP (phosphate diammonique)
+Fonctionement du site :
+    -L'arrivée du soufre liquide par le port JPH
+        -Ce souffre est stocké dans 2 bacs de souffre liquide (2 x 20.000t)
+        -puis transmis à l'atelier sulfurique oû il est transformé en acide sulfurique
+        -L'acide sulfurique est donc stocké dans les 2 bac ACS (2 x 7500t)
+    -L'arrivée du phosphate via pulpe épaissie dans l'unitée d'épaississement de la pulpe de phosphate
+        -Concentration de la pulpe (la pule est un melange entre le phosphate et quelques impurtés)
+        -Transmission de la pulpe concentre vers l'unitée de l'attaque
+        -Reaction chmique entre la pulpe de phosphate et l'acide sulfurique
+        -cette reaction convertit le phosphate en acide phosphorique [H3PO4] et forme du gypse [CaSO4⋅2H2O]
+        -Transmission de cet acide en unitée de stockage et clarification ACP 29%
+        -Transmission aux unitée de concentration (J,K,L) pour passé de 29% à 54%
+        -puis en unitée et clarification ACP 54% oû il est filtré des impurté et augementé en Concentration.
+        *La filtration ce fait par sedimentation*
+    -L'arrivée de l'ammoniac par le JPH usine
+        -stockage de l'amoniac en 2 bacs a ammoniac (2 x 25.000t)
+        -Transmission vers ligne d'engrais afin d'être mélangé a l'acide phosphorique et quelques additifs
+        -Stockage du DAP obtenu dans HE05 et HE06
+    -Export du DAP via plusieurs routes
+
+Transformation du souffre en acide sulfurique :
+    1-Combustion du soufre : Le souffre liquide est brulé pour produire le dioxyde de soufre (SO2)
+        [S + O2 -> SO2]
+    2-Oxydation du SO2  : Reaction catalytique dans un lit de vanadium (V2O5)
+        [2*SO2 + O2 -> 2*SO3]
+        *On utilise un catalyseur afin de accelerer la reaction chimique. Le catalyseur ici est le vanadium (V2O5), qui est un solide utilisé sous forme de grains ou de pellets. Le terme lit signifie que ce solide (les grains) sont immobile, rangé en couches dans une tour catalytique, des gaz chauds (SO2 + O2) passent à travers ce lit, et cette réaction ce produit en haute temperature.*
+    3-Absorption du SO3 dans l'eau : Le trioxyde de soufre (SO3) est dissous dans de l'eau afin de produire de l'acide sulfurique
+        [SO3 + H2O -> H2SO4]

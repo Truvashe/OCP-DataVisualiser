@@ -1,0 +1,103 @@
+ICI tout ce que doit être visualisé
+
+1- 2 bacs de souffre liquide [NTT]
+    Graph en ligne : Niveau du liquide
+
+    Graph en ligne : Temperature sur une periode x
+    Graph en jauge : Temperature en temps réel
+
+2- Atelier sulfurique [PPTT]
+
+    Graph en ligne : Pression sur une periode x
+    Graph en jauge : Pression en temps réel
+
+    Graph en ligne : Temperature sur une periode x
+    Graph en jauge : Temperature en temps réel
+
+3- 2 bacs ACS (ACS = Acide sulfurique) [NTT]
+
+    Graph en ligne : Niveau d Acide
+
+    Graph en ligne : Temperature sur une periode x
+    Graph en jauge : Temperature en temps réel
+
+
+4- Unitée epessissement de pulpe de phosphate [CFT]
+
+    Graph en pie   : Concentration des solides
+    
+    Graph en ligne : Flux sur une periode x
+    Graph en jauge : Temperature en temps réel 
+
+5- Unitée d attaque Filtration [RPPTT]
+
+    Graph en ligne : rendement
+
+    Graph en ligne : Pression sur une periode x
+    Graph en jauge : Pression en temps réel 
+
+    Graph en ligne : Temperature sur une periode x
+    Graph en jauge : Temperature en temps réel
+
+6- Unitée stockage et clarification 29% [NNTT]
+
+    Graph en ligne : Niveau d Acide
+
+    Graph en jauge : Niveau de concentration
+
+    Graph en ligne : Temperature sur une periode x
+    Graph en jauge : Temperature en temps réel
+
+7- Unitée concentration (JKL) [NNDD]
+
+    Graph en jauge : Niveau de concentration entée
+    Graph en jauge : Niveau de concentration sortie
+
+    Graph en ligne : Debit d entrée
+    Graph en ligne : Debit de sortie
+
+8- Unitée stockage et clarification 54% [NNTT]
+
+    Graph en ligne : Niveau d Acide
+
+    Graph en jauge : Niveau de concentration
+
+    Graph en ligne : Temperature sur une periode x
+    Graph en jauge : Temperature en temps réel
+
+9- bacs d ammoniac [NTT]
+
+    Graph en ligne : Niveau du liquide
+
+    Graph en ligne : Temperature sur une periode x
+    Graph en jauge : Temperature en temps réel
+
+10- bacs fuel et enrobant [NTT]
+
+    Graph en ligne : Niveau du liquide
+
+    Graph en ligne : Temperature sur une periode x
+    Graph en jauge : Temperature en temps réel
+
+
+11- lignes d engrais [DHHTT]
+
+    Graph en ligne : Debit de production
+
+    Graph en ligne : Humiditée sur une periode x
+    Graph en jauge : Humiditée en temps réel 
+
+    Graph en ligne : Temperature sur une periode x
+    Graph en jauge : Temperature en temps réel
+    
+12- HE05 & HE06 [NN]
+
+    Graph en ligne : Niveau de remplissage des silos sur une periode x pour HE05
+    Graph en ligne : Niveau de remplissage des silos sur une periode x pour HE06
+
+
+
+
+
+
+

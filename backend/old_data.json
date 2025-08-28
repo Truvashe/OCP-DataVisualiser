@@ -1,0 +1,17 @@
+[
+  {"timestamp":"2025-08-17T08:00:00","unit":"ProductionLine1","value":140,"threshold":150},
+  {"timestamp":"2025-08-17T09:00:00","unit":"ProductionLine1","value":155,"threshold":150},
+  {"timestamp":"2025-08-17T10:00:00","unit":"ProductionLine1","value":148,"threshold":150},
+  {"timestamp":"2025-08-17T08:00:00","unit":"ProductionLine2","value":130,"threshold":145},
+  {"timestamp":"2025-08-17T09:00:00","unit":"ProductionLine2","value":147,"threshold":145},
+  {"timestamp":"2025-08-17T10:00:00","unit":"ProductionLine2","value":142,"threshold":145},
+  {"timestamp":"2025-08-17T08:00:00","unit":"ConcentrationUnit1","value":135,"threshold":140},
+  {"timestamp":"2025-08-17T09:00:00","unit":"ConcentrationUnit1","value":142,"threshold":140},
+  {"timestamp":"2025-08-17T10:00:00","unit":"ConcentrationUnit1","value":138,"threshold":140},
+  {"timestamp":"2025-08-17T08:00:00","unit":"ConcentrationUnit2","value":125,"threshold":135},
+  {"timestamp":"2025-08-17T09:00:00","unit":"ConcentrationUnit2","value":132,"threshold":135},
+  {"timestamp":"2025-08-17T10:00:00","unit":"ConcentrationUnit2","value":136,"threshold":135},
+  {"timestamp":"2025-08-17T08:00:00","unit":"StorageTank1","value":200,"threshold":220},
+  {"timestamp":"2025-08-17T09:00:00","unit":"StorageTank1","value":225,"threshold":220},
+  {"timestamp":"2025-08-17T10:00:00","unit":"StorageTank1","value":215,"threshold":220}
+]

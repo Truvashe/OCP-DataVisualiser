@@ -1,0 +1,1682 @@
+[
+  {
+    "timestamp": "2025-08-01 00:00:00",
+    "debit_H3PO4_tph": 53.56,
+    "debit_NH3_tph": 18.75,
+    "temp_neutralisation_C": 115.1,
+    "prod_DAP_tph": 68.43,
+    "humidite_DAP_pct": 0.98,
+    "granulometrie_OK_pct": 93.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 01:00:00",
+    "debit_H3PO4_tph": 54.87,
+    "debit_NH3_tph": 20.01,
+    "temp_neutralisation_C": 107.9,
+    "prod_DAP_tph": 70.21,
+    "humidite_DAP_pct": 1.09,
+    "granulometrie_OK_pct": 91.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 02:00:00",
+    "debit_H3PO4_tph": 47.43,
+    "debit_NH3_tph": 16.51,
+    "temp_neutralisation_C": 117.9,
+    "prod_DAP_tph": 59.44,
+    "humidite_DAP_pct": 2.41,
+    "granulometrie_OK_pct": 88.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 03:00:00",
+    "debit_H3PO4_tph": 45.31,
+    "debit_NH3_tph": 15.39,
+    "temp_neutralisation_C": 102.8,
+    "prod_DAP_tph": 56.01,
+    "humidite_DAP_pct": 2.18,
+    "granulometrie_OK_pct": 86.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 04:00:00",
+    "debit_H3PO4_tph": 53.06,
+    "debit_NH3_tph": 17.72,
+    "temp_neutralisation_C": 101.5,
+    "prod_DAP_tph": 66.85,
+    "humidite_DAP_pct": 0.61,
+    "granulometrie_OK_pct": 90.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 05:00:00",
+    "debit_H3PO4_tph": 53.27,
+    "debit_NH3_tph": 18.82,
+    "temp_neutralisation_C": 105.7,
+    "prod_DAP_tph": 69.74,
+    "humidite_DAP_pct": 0.85,
+    "granulometrie_OK_pct": 88.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 06:00:00",
+    "debit_H3PO4_tph": 45.34,
+    "debit_NH3_tph": 16.2,
+    "temp_neutralisation_C": 116.6,
+    "prod_DAP_tph": 57.04,
+    "humidite_DAP_pct": 1.11,
+    "granulometrie_OK_pct": 87.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 07:00:00",
+    "debit_H3PO4_tph": 53.77,
+    "debit_NH3_tph": 18.83,
+    "temp_neutralisation_C": 119.1,
+    "prod_DAP_tph": 68.06,
+    "humidite_DAP_pct": 1.96,
+    "granulometrie_OK_pct": 86.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 08:00:00",
+    "debit_H3PO4_tph": 52.81,
+    "debit_NH3_tph": 17.67,
+    "temp_neutralisation_C": 103.8,
+    "prod_DAP_tph": 67.07,
+    "humidite_DAP_pct": 2.34,
+    "granulometrie_OK_pct": 94.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 09:00:00",
+    "debit_H3PO4_tph": 49.76,
+    "debit_NH3_tph": 16.77,
+    "temp_neutralisation_C": 116.1,
+    "prod_DAP_tph": 63.07,
+    "humidite_DAP_pct": 2.42,
+    "granulometrie_OK_pct": 92.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 10:00:00",
+    "debit_H3PO4_tph": 49.54,
+    "debit_NH3_tph": 16.39,
+    "temp_neutralisation_C": 116.8,
+    "prod_DAP_tph": 62.71,
+    "humidite_DAP_pct": 2.26,
+    "granulometrie_OK_pct": 87.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 11:00:00",
+    "debit_H3PO4_tph": 47.66,
+    "debit_NH3_tph": 16.34,
+    "temp_neutralisation_C": 113.8,
+    "prod_DAP_tph": 60.9,
+    "humidite_DAP_pct": 0.89,
+    "granulometrie_OK_pct": 90.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 12:00:00",
+    "debit_H3PO4_tph": 49.59,
+    "debit_NH3_tph": 17.42,
+    "temp_neutralisation_C": 119.6,
+    "prod_DAP_tph": 64.4,
+    "humidite_DAP_pct": 2.42,
+    "granulometrie_OK_pct": 94.4,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 13:00:00",
+    "debit_H3PO4_tph": 54.8,
+    "debit_NH3_tph": 20.0,
+    "temp_neutralisation_C": 102.0,
+    "prod_DAP_tph": 69.95,
+    "humidite_DAP_pct": 2.49,
+    "granulometrie_OK_pct": 87.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 14:00:00",
+    "debit_H3PO4_tph": 45.93,
+    "debit_NH3_tph": 15.72,
+    "temp_neutralisation_C": 117.4,
+    "prod_DAP_tph": 57.85,
+    "humidite_DAP_pct": 1.43,
+    "granulometrie_OK_pct": 87.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 15:00:00",
+    "debit_H3PO4_tph": 46.54,
+    "debit_NH3_tph": 16.26,
+    "temp_neutralisation_C": 103.5,
+    "prod_DAP_tph": 58.72,
+    "humidite_DAP_pct": 1.14,
+    "granulometrie_OK_pct": 91.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 16:00:00",
+    "debit_H3PO4_tph": 54.37,
+    "debit_NH3_tph": 19.91,
+    "temp_neutralisation_C": 113.4,
+    "prod_DAP_tph": 70.1,
+    "humidite_DAP_pct": 0.86,
+    "granulometrie_OK_pct": 89.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 17:00:00",
+    "debit_H3PO4_tph": 45.91,
+    "debit_NH3_tph": 15.61,
+    "temp_neutralisation_C": 110.7,
+    "prod_DAP_tph": 57.9,
+    "humidite_DAP_pct": 0.76,
+    "granulometrie_OK_pct": 88.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 18:00:00",
+    "debit_H3PO4_tph": 49.4,
+    "debit_NH3_tph": 16.97,
+    "temp_neutralisation_C": 113.8,
+    "prod_DAP_tph": 63.84,
+    "humidite_DAP_pct": 2.13,
+    "granulometrie_OK_pct": 94.4,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 19:00:00",
+    "debit_H3PO4_tph": 50.63,
+    "debit_NH3_tph": 17.9,
+    "temp_neutralisation_C": 106.7,
+    "prod_DAP_tph": 65.16,
+    "humidite_DAP_pct": 2.08,
+    "granulometrie_OK_pct": 90.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 20:00:00",
+    "debit_H3PO4_tph": 48.64,
+    "debit_NH3_tph": 17.35,
+    "temp_neutralisation_C": 115.5,
+    "prod_DAP_tph": 62.26,
+    "humidite_DAP_pct": 2.09,
+    "granulometrie_OK_pct": 91.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 21:00:00",
+    "debit_H3PO4_tph": 54.68,
+    "debit_NH3_tph": 20.11,
+    "temp_neutralisation_C": 119.6,
+    "prod_DAP_tph": 72.25,
+    "humidite_DAP_pct": 0.69,
+    "granulometrie_OK_pct": 93.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 22:00:00",
+    "debit_H3PO4_tph": 47.75,
+    "debit_NH3_tph": 17.24,
+    "temp_neutralisation_C": 105.1,
+    "prod_DAP_tph": 62.28,
+    "humidite_DAP_pct": 0.77,
+    "granulometrie_OK_pct": 87.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-01 23:00:00",
+    "debit_H3PO4_tph": 49.79,
+    "debit_NH3_tph": 16.71,
+    "temp_neutralisation_C": 119.9,
+    "prod_DAP_tph": 62.07,
+    "humidite_DAP_pct": 1.37,
+    "granulometrie_OK_pct": 90.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 00:00:00",
+    "debit_H3PO4_tph": 51.52,
+    "debit_NH3_tph": 18.41,
+    "temp_neutralisation_C": 116.4,
+    "prod_DAP_tph": 66.98,
+    "humidite_DAP_pct": 1.77,
+    "granulometrie_OK_pct": 93.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 01:00:00",
+    "debit_H3PO4_tph": 54.9,
+    "debit_NH3_tph": 19.43,
+    "temp_neutralisation_C": 100.3,
+    "prod_DAP_tph": 70.38,
+    "humidite_DAP_pct": 1.76,
+    "granulometrie_OK_pct": 90.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 02:00:00",
+    "debit_H3PO4_tph": 49.01,
+    "debit_NH3_tph": 16.3,
+    "temp_neutralisation_C": 109.4,
+    "prod_DAP_tph": 60.49,
+    "humidite_DAP_pct": 0.7,
+    "granulometrie_OK_pct": 85.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 03:00:00",
+    "debit_H3PO4_tph": 53.27,
+    "debit_NH3_tph": 18.11,
+    "temp_neutralisation_C": 101.6,
+    "prod_DAP_tph": 67.08,
+    "humidite_DAP_pct": 2.43,
+    "granulometrie_OK_pct": 86.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 04:00:00",
+    "debit_H3PO4_tph": 49.67,
+    "debit_NH3_tph": 17.77,
+    "temp_neutralisation_C": 114.7,
+    "prod_DAP_tph": 62.45,
+    "humidite_DAP_pct": 1.84,
+    "granulometrie_OK_pct": 89.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 05:00:00",
+    "debit_H3PO4_tph": 46.72,
+    "debit_NH3_tph": 16.73,
+    "temp_neutralisation_C": 104.3,
+    "prod_DAP_tph": 59.95,
+    "humidite_DAP_pct": 0.9,
+    "granulometrie_OK_pct": 87.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 06:00:00",
+    "debit_H3PO4_tph": 52.17,
+    "debit_NH3_tph": 17.5,
+    "temp_neutralisation_C": 103.0,
+    "prod_DAP_tph": 66.07,
+    "humidite_DAP_pct": 2.15,
+    "granulometrie_OK_pct": 91.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 07:00:00",
+    "debit_H3PO4_tph": 45.89,
+    "debit_NH3_tph": 15.42,
+    "temp_neutralisation_C": 102.3,
+    "prod_DAP_tph": 58.9,
+    "humidite_DAP_pct": 0.89,
+    "granulometrie_OK_pct": 86.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 08:00:00",
+    "debit_H3PO4_tph": 49.17,
+    "debit_NH3_tph": 16.81,
+    "temp_neutralisation_C": 109.7,
+    "prod_DAP_tph": 62.76,
+    "humidite_DAP_pct": 1.92,
+    "granulometrie_OK_pct": 88.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 09:00:00",
+    "debit_H3PO4_tph": 46.59,
+    "debit_NH3_tph": 17.19,
+    "temp_neutralisation_C": 112.6,
+    "prod_DAP_tph": 61.0,
+    "humidite_DAP_pct": 1.37,
+    "granulometrie_OK_pct": 86.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 10:00:00",
+    "debit_H3PO4_tph": 50.39,
+    "debit_NH3_tph": 18.24,
+    "temp_neutralisation_C": 109.3,
+    "prod_DAP_tph": 63.99,
+    "humidite_DAP_pct": 1.8,
+    "granulometrie_OK_pct": 93.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 11:00:00",
+    "debit_H3PO4_tph": 47.87,
+    "debit_NH3_tph": 16.2,
+    "temp_neutralisation_C": 119.9,
+    "prod_DAP_tph": 59.48,
+    "humidite_DAP_pct": 1.75,
+    "granulometrie_OK_pct": 94.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 12:00:00",
+    "debit_H3PO4_tph": 50.13,
+    "debit_NH3_tph": 18.36,
+    "temp_neutralisation_C": 108.1,
+    "prod_DAP_tph": 65.74,
+    "humidite_DAP_pct": 1.59,
+    "granulometrie_OK_pct": 92.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 13:00:00",
+    "debit_H3PO4_tph": 52.29,
+    "debit_NH3_tph": 18.23,
+    "temp_neutralisation_C": 109.9,
+    "prod_DAP_tph": 67.1,
+    "humidite_DAP_pct": 0.87,
+    "granulometrie_OK_pct": 89.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 14:00:00",
+    "debit_H3PO4_tph": 52.39,
+    "debit_NH3_tph": 18.36,
+    "temp_neutralisation_C": 117.4,
+    "prod_DAP_tph": 67.82,
+    "humidite_DAP_pct": 1.83,
+    "granulometrie_OK_pct": 90.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 15:00:00",
+    "debit_H3PO4_tph": 54.12,
+    "debit_NH3_tph": 18.28,
+    "temp_neutralisation_C": 101.2,
+    "prod_DAP_tph": 70.36,
+    "humidite_DAP_pct": 1.27,
+    "granulometrie_OK_pct": 93.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 16:00:00",
+    "debit_H3PO4_tph": 46.0,
+    "debit_NH3_tph": 17.02,
+    "temp_neutralisation_C": 113.7,
+    "prod_DAP_tph": 59.24,
+    "humidite_DAP_pct": 1.67,
+    "granulometrie_OK_pct": 94.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 17:00:00",
+    "debit_H3PO4_tph": 50.17,
+    "debit_NH3_tph": 16.75,
+    "temp_neutralisation_C": 112.1,
+    "prod_DAP_tph": 62.51,
+    "humidite_DAP_pct": 1.19,
+    "granulometrie_OK_pct": 87.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 18:00:00",
+    "debit_H3PO4_tph": 49.28,
+    "debit_NH3_tph": 17.33,
+    "temp_neutralisation_C": 115.1,
+    "prod_DAP_tph": 63.55,
+    "humidite_DAP_pct": 0.57,
+    "granulometrie_OK_pct": 85.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 19:00:00",
+    "debit_H3PO4_tph": 53.71,
+    "debit_NH3_tph": 18.9,
+    "temp_neutralisation_C": 103.2,
+    "prod_DAP_tph": 68.52,
+    "humidite_DAP_pct": 0.82,
+    "granulometrie_OK_pct": 85.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 20:00:00",
+    "debit_H3PO4_tph": 49.09,
+    "debit_NH3_tph": 16.53,
+    "temp_neutralisation_C": 112.4,
+    "prod_DAP_tph": 62.21,
+    "humidite_DAP_pct": 1.0,
+    "granulometrie_OK_pct": 93.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 21:00:00",
+    "debit_H3PO4_tph": 49.78,
+    "debit_NH3_tph": 18.1,
+    "temp_neutralisation_C": 106.7,
+    "prod_DAP_tph": 64.21,
+    "humidite_DAP_pct": 0.89,
+    "granulometrie_OK_pct": 87.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 22:00:00",
+    "debit_H3PO4_tph": 48.87,
+    "debit_NH3_tph": 17.51,
+    "temp_neutralisation_C": 105.2,
+    "prod_DAP_tph": 61.68,
+    "humidite_DAP_pct": 1.28,
+    "granulometrie_OK_pct": 91.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-02 23:00:00",
+    "debit_H3PO4_tph": 52.53,
+    "debit_NH3_tph": 18.91,
+    "temp_neutralisation_C": 117.5,
+    "prod_DAP_tph": 67.16,
+    "humidite_DAP_pct": 2.11,
+    "granulometrie_OK_pct": 92.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 00:00:00",
+    "debit_H3PO4_tph": 54.01,
+    "debit_NH3_tph": 19.86,
+    "temp_neutralisation_C": 118.7,
+    "prod_DAP_tph": 69.96,
+    "humidite_DAP_pct": 1.23,
+    "granulometrie_OK_pct": 88.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 01:00:00",
+    "debit_H3PO4_tph": 52.95,
+    "debit_NH3_tph": 18.69,
+    "temp_neutralisation_C": 109.0,
+    "prod_DAP_tph": 66.97,
+    "humidite_DAP_pct": 0.83,
+    "granulometrie_OK_pct": 86.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 02:00:00",
+    "debit_H3PO4_tph": 54.51,
+    "debit_NH3_tph": 18.59,
+    "temp_neutralisation_C": 111.0,
+    "prod_DAP_tph": 70.22,
+    "humidite_DAP_pct": 1.85,
+    "granulometrie_OK_pct": 85.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 03:00:00",
+    "debit_H3PO4_tph": 52.77,
+    "debit_NH3_tph": 19.36,
+    "temp_neutralisation_C": 104.7,
+    "prod_DAP_tph": 69.12,
+    "humidite_DAP_pct": 1.56,
+    "granulometrie_OK_pct": 93.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 04:00:00",
+    "debit_H3PO4_tph": 46.54,
+    "debit_NH3_tph": 16.81,
+    "temp_neutralisation_C": 115.2,
+    "prod_DAP_tph": 59.0,
+    "humidite_DAP_pct": 0.68,
+    "granulometrie_OK_pct": 86.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 05:00:00",
+    "debit_H3PO4_tph": 54.23,
+    "debit_NH3_tph": 19.49,
+    "temp_neutralisation_C": 112.0,
+    "prod_DAP_tph": 71.31,
+    "humidite_DAP_pct": 0.9,
+    "granulometrie_OK_pct": 85.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 06:00:00",
+    "debit_H3PO4_tph": 53.44,
+    "debit_NH3_tph": 18.21,
+    "temp_neutralisation_C": 115.8,
+    "prod_DAP_tph": 67.91,
+    "humidite_DAP_pct": 1.93,
+    "granulometrie_OK_pct": 89.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 07:00:00",
+    "debit_H3PO4_tph": 48.3,
+    "debit_NH3_tph": 15.94,
+    "temp_neutralisation_C": 114.8,
+    "prod_DAP_tph": 60.47,
+    "humidite_DAP_pct": 0.91,
+    "granulometrie_OK_pct": 88.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 08:00:00",
+    "debit_H3PO4_tph": 52.12,
+    "debit_NH3_tph": 17.51,
+    "temp_neutralisation_C": 104.3,
+    "prod_DAP_tph": 67.08,
+    "humidite_DAP_pct": 1.02,
+    "granulometrie_OK_pct": 88.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 09:00:00",
+    "debit_H3PO4_tph": 49.87,
+    "debit_NH3_tph": 18.25,
+    "temp_neutralisation_C": 107.2,
+    "prod_DAP_tph": 64.61,
+    "humidite_DAP_pct": 2.09,
+    "granulometrie_OK_pct": 85.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 10:00:00",
+    "debit_H3PO4_tph": 45.96,
+    "debit_NH3_tph": 16.0,
+    "temp_neutralisation_C": 100.0,
+    "prod_DAP_tph": 59.76,
+    "humidite_DAP_pct": 0.59,
+    "granulometrie_OK_pct": 86.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 11:00:00",
+    "debit_H3PO4_tph": 47.68,
+    "debit_NH3_tph": 17.47,
+    "temp_neutralisation_C": 116.1,
+    "prod_DAP_tph": 62.4,
+    "humidite_DAP_pct": 2.22,
+    "granulometrie_OK_pct": 90.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 12:00:00",
+    "debit_H3PO4_tph": 52.4,
+    "debit_NH3_tph": 17.62,
+    "temp_neutralisation_C": 105.9,
+    "prod_DAP_tph": 66.56,
+    "humidite_DAP_pct": 1.73,
+    "granulometrie_OK_pct": 90.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 13:00:00",
+    "debit_H3PO4_tph": 46.79,
+    "debit_NH3_tph": 16.34,
+    "temp_neutralisation_C": 107.7,
+    "prod_DAP_tph": 59.37,
+    "humidite_DAP_pct": 2.02,
+    "granulometrie_OK_pct": 93.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 14:00:00",
+    "debit_H3PO4_tph": 54.47,
+    "debit_NH3_tph": 18.22,
+    "temp_neutralisation_C": 106.2,
+    "prod_DAP_tph": 70.31,
+    "humidite_DAP_pct": 2.2,
+    "granulometrie_OK_pct": 90.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 15:00:00",
+    "debit_H3PO4_tph": 47.12,
+    "debit_NH3_tph": 15.54,
+    "temp_neutralisation_C": 119.4,
+    "prod_DAP_tph": 59.36,
+    "humidite_DAP_pct": 2.49,
+    "granulometrie_OK_pct": 94.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 16:00:00",
+    "debit_H3PO4_tph": 49.08,
+    "debit_NH3_tph": 17.32,
+    "temp_neutralisation_C": 102.2,
+    "prod_DAP_tph": 63.83,
+    "humidite_DAP_pct": 1.05,
+    "granulometrie_OK_pct": 88.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 17:00:00",
+    "debit_H3PO4_tph": 46.62,
+    "debit_NH3_tph": 17.08,
+    "temp_neutralisation_C": 119.3,
+    "prod_DAP_tph": 59.87,
+    "humidite_DAP_pct": 2.27,
+    "granulometrie_OK_pct": 87.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 18:00:00",
+    "debit_H3PO4_tph": 45.17,
+    "debit_NH3_tph": 16.58,
+    "temp_neutralisation_C": 108.0,
+    "prod_DAP_tph": 59.5,
+    "humidite_DAP_pct": 0.89,
+    "granulometrie_OK_pct": 85.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 19:00:00",
+    "debit_H3PO4_tph": 54.05,
+    "debit_NH3_tph": 19.05,
+    "temp_neutralisation_C": 101.8,
+    "prod_DAP_tph": 71.06,
+    "humidite_DAP_pct": 0.58,
+    "granulometrie_OK_pct": 89.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 20:00:00",
+    "debit_H3PO4_tph": 54.53,
+    "debit_NH3_tph": 18.42,
+    "temp_neutralisation_C": 112.4,
+    "prod_DAP_tph": 70.88,
+    "humidite_DAP_pct": 1.86,
+    "granulometrie_OK_pct": 90.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 21:00:00",
+    "debit_H3PO4_tph": 54.19,
+    "debit_NH3_tph": 19.74,
+    "temp_neutralisation_C": 113.1,
+    "prod_DAP_tph": 69.98,
+    "humidite_DAP_pct": 1.09,
+    "granulometrie_OK_pct": 93.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 22:00:00",
+    "debit_H3PO4_tph": 48.64,
+    "debit_NH3_tph": 17.62,
+    "temp_neutralisation_C": 118.5,
+    "prod_DAP_tph": 62.74,
+    "humidite_DAP_pct": 1.59,
+    "granulometrie_OK_pct": 87.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-03 23:00:00",
+    "debit_H3PO4_tph": 53.26,
+    "debit_NH3_tph": 19.01,
+    "temp_neutralisation_C": 106.3,
+    "prod_DAP_tph": 67.52,
+    "humidite_DAP_pct": 2.21,
+    "granulometrie_OK_pct": 91.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 00:00:00",
+    "debit_H3PO4_tph": 48.12,
+    "debit_NH3_tph": 17.66,
+    "temp_neutralisation_C": 102.4,
+    "prod_DAP_tph": 63.26,
+    "humidite_DAP_pct": 1.05,
+    "granulometrie_OK_pct": 85.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 01:00:00",
+    "debit_H3PO4_tph": 51.04,
+    "debit_NH3_tph": 18.21,
+    "temp_neutralisation_C": 108.8,
+    "prod_DAP_tph": 65.35,
+    "humidite_DAP_pct": 0.5,
+    "granulometrie_OK_pct": 90.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 02:00:00",
+    "debit_H3PO4_tph": 49.12,
+    "debit_NH3_tph": 17.04,
+    "temp_neutralisation_C": 103.6,
+    "prod_DAP_tph": 64.11,
+    "humidite_DAP_pct": 1.38,
+    "granulometrie_OK_pct": 86.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 03:00:00",
+    "debit_H3PO4_tph": 51.16,
+    "debit_NH3_tph": 17.26,
+    "temp_neutralisation_C": 109.3,
+    "prod_DAP_tph": 64.13,
+    "humidite_DAP_pct": 2.38,
+    "granulometrie_OK_pct": 89.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 04:00:00",
+    "debit_H3PO4_tph": 45.57,
+    "debit_NH3_tph": 15.19,
+    "temp_neutralisation_C": 115.7,
+    "prod_DAP_tph": 55.93,
+    "humidite_DAP_pct": 1.46,
+    "granulometrie_OK_pct": 94.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 05:00:00",
+    "debit_H3PO4_tph": 53.05,
+    "debit_NH3_tph": 17.72,
+    "temp_neutralisation_C": 100.2,
+    "prod_DAP_tph": 66.2,
+    "humidite_DAP_pct": 1.1,
+    "granulometrie_OK_pct": 85.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 06:00:00",
+    "debit_H3PO4_tph": 50.7,
+    "debit_NH3_tph": 18.54,
+    "temp_neutralisation_C": 105.9,
+    "prod_DAP_tph": 65.67,
+    "humidite_DAP_pct": 2.13,
+    "granulometrie_OK_pct": 92.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 07:00:00",
+    "debit_H3PO4_tph": 48.08,
+    "debit_NH3_tph": 17.45,
+    "temp_neutralisation_C": 105.7,
+    "prod_DAP_tph": 62.32,
+    "humidite_DAP_pct": 2.44,
+    "granulometrie_OK_pct": 87.4,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 08:00:00",
+    "debit_H3PO4_tph": 51.53,
+    "debit_NH3_tph": 18.38,
+    "temp_neutralisation_C": 105.9,
+    "prod_DAP_tph": 65.59,
+    "humidite_DAP_pct": 1.01,
+    "granulometrie_OK_pct": 91.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 09:00:00",
+    "debit_H3PO4_tph": 54.56,
+    "debit_NH3_tph": 19.6,
+    "temp_neutralisation_C": 101.1,
+    "prod_DAP_tph": 69.49,
+    "humidite_DAP_pct": 0.74,
+    "granulometrie_OK_pct": 91.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 10:00:00",
+    "debit_H3PO4_tph": 45.02,
+    "debit_NH3_tph": 15.37,
+    "temp_neutralisation_C": 106.3,
+    "prod_DAP_tph": 55.81,
+    "humidite_DAP_pct": 0.71,
+    "granulometrie_OK_pct": 95.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 11:00:00",
+    "debit_H3PO4_tph": 54.44,
+    "debit_NH3_tph": 19.26,
+    "temp_neutralisation_C": 111.7,
+    "prod_DAP_tph": 70.05,
+    "humidite_DAP_pct": 2.29,
+    "granulometrie_OK_pct": 91.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 12:00:00",
+    "debit_H3PO4_tph": 54.07,
+    "debit_NH3_tph": 19.28,
+    "temp_neutralisation_C": 115.5,
+    "prod_DAP_tph": 69.15,
+    "humidite_DAP_pct": 2.37,
+    "granulometrie_OK_pct": 93.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 13:00:00",
+    "debit_H3PO4_tph": 50.98,
+    "debit_NH3_tph": 17.04,
+    "temp_neutralisation_C": 112.2,
+    "prod_DAP_tph": 65.0,
+    "humidite_DAP_pct": 1.11,
+    "granulometrie_OK_pct": 94.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 14:00:00",
+    "debit_H3PO4_tph": 45.38,
+    "debit_NH3_tph": 16.35,
+    "temp_neutralisation_C": 119.0,
+    "prod_DAP_tph": 59.28,
+    "humidite_DAP_pct": 1.47,
+    "granulometrie_OK_pct": 86.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 15:00:00",
+    "debit_H3PO4_tph": 51.96,
+    "debit_NH3_tph": 17.5,
+    "temp_neutralisation_C": 119.7,
+    "prod_DAP_tph": 65.77,
+    "humidite_DAP_pct": 1.25,
+    "granulometrie_OK_pct": 94.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 16:00:00",
+    "debit_H3PO4_tph": 54.53,
+    "debit_NH3_tph": 18.27,
+    "temp_neutralisation_C": 118.4,
+    "prod_DAP_tph": 68.27,
+    "humidite_DAP_pct": 1.9,
+    "granulometrie_OK_pct": 93.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 17:00:00",
+    "debit_H3PO4_tph": 53.29,
+    "debit_NH3_tph": 19.03,
+    "temp_neutralisation_C": 118.1,
+    "prod_DAP_tph": 68.41,
+    "humidite_DAP_pct": 0.79,
+    "granulometrie_OK_pct": 85.4,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 18:00:00",
+    "debit_H3PO4_tph": 53.04,
+    "debit_NH3_tph": 19.28,
+    "temp_neutralisation_C": 101.1,
+    "prod_DAP_tph": 69.73,
+    "humidite_DAP_pct": 0.5,
+    "granulometrie_OK_pct": 88.4,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 19:00:00",
+    "debit_H3PO4_tph": 47.95,
+    "debit_NH3_tph": 16.24,
+    "temp_neutralisation_C": 109.2,
+    "prod_DAP_tph": 59.96,
+    "humidite_DAP_pct": 1.94,
+    "granulometrie_OK_pct": 85.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 20:00:00",
+    "debit_H3PO4_tph": 49.27,
+    "debit_NH3_tph": 16.4,
+    "temp_neutralisation_C": 100.6,
+    "prod_DAP_tph": 60.97,
+    "humidite_DAP_pct": 1.75,
+    "granulometrie_OK_pct": 92.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 21:00:00",
+    "debit_H3PO4_tph": 45.21,
+    "debit_NH3_tph": 14.96,
+    "temp_neutralisation_C": 100.5,
+    "prod_DAP_tph": 55.63,
+    "humidite_DAP_pct": 1.58,
+    "granulometrie_OK_pct": 90.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 22:00:00",
+    "debit_H3PO4_tph": 47.32,
+    "debit_NH3_tph": 16.76,
+    "temp_neutralisation_C": 116.3,
+    "prod_DAP_tph": 60.64,
+    "humidite_DAP_pct": 1.21,
+    "granulometrie_OK_pct": 85.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-04 23:00:00",
+    "debit_H3PO4_tph": 47.88,
+    "debit_NH3_tph": 17.57,
+    "temp_neutralisation_C": 104.5,
+    "prod_DAP_tph": 60.72,
+    "humidite_DAP_pct": 1.32,
+    "granulometrie_OK_pct": 87.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 00:00:00",
+    "debit_H3PO4_tph": 51.04,
+    "debit_NH3_tph": 18.12,
+    "temp_neutralisation_C": 108.3,
+    "prod_DAP_tph": 66.15,
+    "humidite_DAP_pct": 0.55,
+    "granulometrie_OK_pct": 88.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 01:00:00",
+    "debit_H3PO4_tph": 45.93,
+    "debit_NH3_tph": 15.88,
+    "temp_neutralisation_C": 106.2,
+    "prod_DAP_tph": 59.27,
+    "humidite_DAP_pct": 1.1,
+    "granulometrie_OK_pct": 93.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 02:00:00",
+    "debit_H3PO4_tph": 47.88,
+    "debit_NH3_tph": 16.35,
+    "temp_neutralisation_C": 106.9,
+    "prod_DAP_tph": 61.3,
+    "humidite_DAP_pct": 2.21,
+    "granulometrie_OK_pct": 85.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 03:00:00",
+    "debit_H3PO4_tph": 52.71,
+    "debit_NH3_tph": 18.42,
+    "temp_neutralisation_C": 116.0,
+    "prod_DAP_tph": 68.53,
+    "humidite_DAP_pct": 2.17,
+    "granulometrie_OK_pct": 94.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 04:00:00",
+    "debit_H3PO4_tph": 48.78,
+    "debit_NH3_tph": 17.05,
+    "temp_neutralisation_C": 112.9,
+    "prod_DAP_tph": 63.37,
+    "humidite_DAP_pct": 1.43,
+    "granulometrie_OK_pct": 91.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 05:00:00",
+    "debit_H3PO4_tph": 45.57,
+    "debit_NH3_tph": 16.24,
+    "temp_neutralisation_C": 104.5,
+    "prod_DAP_tph": 58.41,
+    "humidite_DAP_pct": 1.35,
+    "granulometrie_OK_pct": 94.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 06:00:00",
+    "debit_H3PO4_tph": 54.68,
+    "debit_NH3_tph": 18.52,
+    "temp_neutralisation_C": 110.5,
+    "prod_DAP_tph": 69.6,
+    "humidite_DAP_pct": 1.41,
+    "granulometrie_OK_pct": 89.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 07:00:00",
+    "debit_H3PO4_tph": 54.46,
+    "debit_NH3_tph": 18.66,
+    "temp_neutralisation_C": 112.4,
+    "prod_DAP_tph": 69.83,
+    "humidite_DAP_pct": 1.69,
+    "granulometrie_OK_pct": 94.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 08:00:00",
+    "debit_H3PO4_tph": 53.28,
+    "debit_NH3_tph": 18.25,
+    "temp_neutralisation_C": 118.3,
+    "prod_DAP_tph": 69.24,
+    "humidite_DAP_pct": 0.86,
+    "granulometrie_OK_pct": 92.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 09:00:00",
+    "debit_H3PO4_tph": 47.2,
+    "debit_NH3_tph": 16.26,
+    "temp_neutralisation_C": 113.4,
+    "prod_DAP_tph": 59.64,
+    "humidite_DAP_pct": 1.48,
+    "granulometrie_OK_pct": 88.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 10:00:00",
+    "debit_H3PO4_tph": 53.6,
+    "debit_NH3_tph": 19.27,
+    "temp_neutralisation_C": 108.5,
+    "prod_DAP_tph": 69.06,
+    "humidite_DAP_pct": 2.27,
+    "granulometrie_OK_pct": 91.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 11:00:00",
+    "debit_H3PO4_tph": 46.88,
+    "debit_NH3_tph": 15.68,
+    "temp_neutralisation_C": 115.7,
+    "prod_DAP_tph": 59.51,
+    "humidite_DAP_pct": 1.31,
+    "granulometrie_OK_pct": 93.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 12:00:00",
+    "debit_H3PO4_tph": 47.14,
+    "debit_NH3_tph": 15.88,
+    "temp_neutralisation_C": 107.1,
+    "prod_DAP_tph": 60.21,
+    "humidite_DAP_pct": 1.05,
+    "granulometrie_OK_pct": 86.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 13:00:00",
+    "debit_H3PO4_tph": 49.63,
+    "debit_NH3_tph": 17.44,
+    "temp_neutralisation_C": 104.6,
+    "prod_DAP_tph": 64.64,
+    "humidite_DAP_pct": 1.75,
+    "granulometrie_OK_pct": 90.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 14:00:00",
+    "debit_H3PO4_tph": 49.55,
+    "debit_NH3_tph": 16.95,
+    "temp_neutralisation_C": 119.9,
+    "prod_DAP_tph": 64.16,
+    "humidite_DAP_pct": 1.0,
+    "granulometrie_OK_pct": 87.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 15:00:00",
+    "debit_H3PO4_tph": 46.05,
+    "debit_NH3_tph": 16.15,
+    "temp_neutralisation_C": 112.0,
+    "prod_DAP_tph": 57.38,
+    "humidite_DAP_pct": 0.5,
+    "granulometrie_OK_pct": 87.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 16:00:00",
+    "debit_H3PO4_tph": 45.2,
+    "debit_NH3_tph": 16.54,
+    "temp_neutralisation_C": 107.6,
+    "prod_DAP_tph": 58.34,
+    "humidite_DAP_pct": 1.24,
+    "granulometrie_OK_pct": 89.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 17:00:00",
+    "debit_H3PO4_tph": 50.16,
+    "debit_NH3_tph": 17.15,
+    "temp_neutralisation_C": 115.0,
+    "prod_DAP_tph": 63.01,
+    "humidite_DAP_pct": 1.91,
+    "granulometrie_OK_pct": 92.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 18:00:00",
+    "debit_H3PO4_tph": 50.8,
+    "debit_NH3_tph": 18.14,
+    "temp_neutralisation_C": 115.9,
+    "prod_DAP_tph": 64.61,
+    "humidite_DAP_pct": 0.8,
+    "granulometrie_OK_pct": 88.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 19:00:00",
+    "debit_H3PO4_tph": 48.23,
+    "debit_NH3_tph": 17.19,
+    "temp_neutralisation_C": 117.9,
+    "prod_DAP_tph": 60.45,
+    "humidite_DAP_pct": 1.78,
+    "granulometrie_OK_pct": 89.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 20:00:00",
+    "debit_H3PO4_tph": 51.75,
+    "debit_NH3_tph": 18.85,
+    "temp_neutralisation_C": 114.0,
+    "prod_DAP_tph": 67.08,
+    "humidite_DAP_pct": 1.99,
+    "granulometrie_OK_pct": 86.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 21:00:00",
+    "debit_H3PO4_tph": 52.51,
+    "debit_NH3_tph": 18.97,
+    "temp_neutralisation_C": 114.3,
+    "prod_DAP_tph": 68.25,
+    "humidite_DAP_pct": 2.09,
+    "granulometrie_OK_pct": 93.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 22:00:00",
+    "debit_H3PO4_tph": 45.54,
+    "debit_NH3_tph": 15.4,
+    "temp_neutralisation_C": 113.9,
+    "prod_DAP_tph": 58.24,
+    "humidite_DAP_pct": 1.89,
+    "granulometrie_OK_pct": 92.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-05 23:00:00",
+    "debit_H3PO4_tph": 47.39,
+    "debit_NH3_tph": 16.8,
+    "temp_neutralisation_C": 112.8,
+    "prod_DAP_tph": 59.41,
+    "humidite_DAP_pct": 1.98,
+    "granulometrie_OK_pct": 94.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 00:00:00",
+    "debit_H3PO4_tph": 54.87,
+    "debit_NH3_tph": 18.3,
+    "temp_neutralisation_C": 109.7,
+    "prod_DAP_tph": 68.98,
+    "humidite_DAP_pct": 1.0,
+    "granulometrie_OK_pct": 89.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 01:00:00",
+    "debit_H3PO4_tph": 49.3,
+    "debit_NH3_tph": 17.18,
+    "temp_neutralisation_C": 112.9,
+    "prod_DAP_tph": 63.53,
+    "humidite_DAP_pct": 1.61,
+    "granulometrie_OK_pct": 91.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 02:00:00",
+    "debit_H3PO4_tph": 45.62,
+    "debit_NH3_tph": 15.6,
+    "temp_neutralisation_C": 103.7,
+    "prod_DAP_tph": 58.82,
+    "humidite_DAP_pct": 1.8,
+    "granulometrie_OK_pct": 86.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 03:00:00",
+    "debit_H3PO4_tph": 47.82,
+    "debit_NH3_tph": 16.74,
+    "temp_neutralisation_C": 112.0,
+    "prod_DAP_tph": 59.86,
+    "humidite_DAP_pct": 0.59,
+    "granulometrie_OK_pct": 89.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 04:00:00",
+    "debit_H3PO4_tph": 48.85,
+    "debit_NH3_tph": 17.08,
+    "temp_neutralisation_C": 118.9,
+    "prod_DAP_tph": 63.58,
+    "humidite_DAP_pct": 0.93,
+    "granulometrie_OK_pct": 89.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 05:00:00",
+    "debit_H3PO4_tph": 54.46,
+    "debit_NH3_tph": 18.29,
+    "temp_neutralisation_C": 105.2,
+    "prod_DAP_tph": 69.58,
+    "humidite_DAP_pct": 0.66,
+    "granulometrie_OK_pct": 90.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 06:00:00",
+    "debit_H3PO4_tph": 49.57,
+    "debit_NH3_tph": 17.35,
+    "temp_neutralisation_C": 119.5,
+    "prod_DAP_tph": 62.71,
+    "humidite_DAP_pct": 1.11,
+    "granulometrie_OK_pct": 92.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 07:00:00",
+    "debit_H3PO4_tph": 49.49,
+    "debit_NH3_tph": 16.5,
+    "temp_neutralisation_C": 105.7,
+    "prod_DAP_tph": 62.46,
+    "humidite_DAP_pct": 1.68,
+    "granulometrie_OK_pct": 89.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 08:00:00",
+    "debit_H3PO4_tph": 54.8,
+    "debit_NH3_tph": 19.99,
+    "temp_neutralisation_C": 102.8,
+    "prod_DAP_tph": 71.97,
+    "humidite_DAP_pct": 2.23,
+    "granulometrie_OK_pct": 93.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 09:00:00",
+    "debit_H3PO4_tph": 53.68,
+    "debit_NH3_tph": 19.55,
+    "temp_neutralisation_C": 115.3,
+    "prod_DAP_tph": 69.06,
+    "humidite_DAP_pct": 1.49,
+    "granulometrie_OK_pct": 85.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 10:00:00",
+    "debit_H3PO4_tph": 49.16,
+    "debit_NH3_tph": 16.37,
+    "temp_neutralisation_C": 117.7,
+    "prod_DAP_tph": 62.84,
+    "humidite_DAP_pct": 1.67,
+    "granulometrie_OK_pct": 89.4,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 11:00:00",
+    "debit_H3PO4_tph": 48.61,
+    "debit_NH3_tph": 17.37,
+    "temp_neutralisation_C": 104.6,
+    "prod_DAP_tph": 63.29,
+    "humidite_DAP_pct": 0.53,
+    "granulometrie_OK_pct": 94.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 12:00:00",
+    "debit_H3PO4_tph": 52.31,
+    "debit_NH3_tph": 18.82,
+    "temp_neutralisation_C": 111.5,
+    "prod_DAP_tph": 67.52,
+    "humidite_DAP_pct": 1.75,
+    "granulometrie_OK_pct": 90.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 13:00:00",
+    "debit_H3PO4_tph": 47.83,
+    "debit_NH3_tph": 17.37,
+    "temp_neutralisation_C": 112.8,
+    "prod_DAP_tph": 62.84,
+    "humidite_DAP_pct": 1.08,
+    "granulometrie_OK_pct": 87.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 14:00:00",
+    "debit_H3PO4_tph": 51.32,
+    "debit_NH3_tph": 18.94,
+    "temp_neutralisation_C": 113.7,
+    "prod_DAP_tph": 67.74,
+    "humidite_DAP_pct": 1.77,
+    "granulometrie_OK_pct": 91.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 15:00:00",
+    "debit_H3PO4_tph": 53.17,
+    "debit_NH3_tph": 18.77,
+    "temp_neutralisation_C": 100.7,
+    "prod_DAP_tph": 69.5,
+    "humidite_DAP_pct": 2.13,
+    "granulometrie_OK_pct": 91.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 16:00:00",
+    "debit_H3PO4_tph": 50.51,
+    "debit_NH3_tph": 17.42,
+    "temp_neutralisation_C": 119.3,
+    "prod_DAP_tph": 64.91,
+    "humidite_DAP_pct": 1.54,
+    "granulometrie_OK_pct": 92.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 17:00:00",
+    "debit_H3PO4_tph": 53.7,
+    "debit_NH3_tph": 19.05,
+    "temp_neutralisation_C": 114.7,
+    "prod_DAP_tph": 70.09,
+    "humidite_DAP_pct": 1.96,
+    "granulometrie_OK_pct": 87.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 18:00:00",
+    "debit_H3PO4_tph": 53.1,
+    "debit_NH3_tph": 19.43,
+    "temp_neutralisation_C": 114.9,
+    "prod_DAP_tph": 68.16,
+    "humidite_DAP_pct": 0.58,
+    "granulometrie_OK_pct": 89.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 19:00:00",
+    "debit_H3PO4_tph": 51.95,
+    "debit_NH3_tph": 17.58,
+    "temp_neutralisation_C": 116.8,
+    "prod_DAP_tph": 66.37,
+    "humidite_DAP_pct": 0.52,
+    "granulometrie_OK_pct": 85.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 20:00:00",
+    "debit_H3PO4_tph": 51.01,
+    "debit_NH3_tph": 18.24,
+    "temp_neutralisation_C": 114.5,
+    "prod_DAP_tph": 66.69,
+    "humidite_DAP_pct": 2.37,
+    "granulometrie_OK_pct": 87.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 21:00:00",
+    "debit_H3PO4_tph": 45.19,
+    "debit_NH3_tph": 15.99,
+    "temp_neutralisation_C": 119.8,
+    "prod_DAP_tph": 56.53,
+    "humidite_DAP_pct": 2.29,
+    "granulometrie_OK_pct": 90.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 22:00:00",
+    "debit_H3PO4_tph": 51.37,
+    "debit_NH3_tph": 18.89,
+    "temp_neutralisation_C": 102.7,
+    "prod_DAP_tph": 67.92,
+    "humidite_DAP_pct": 2.02,
+    "granulometrie_OK_pct": 94.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-06 23:00:00",
+    "debit_H3PO4_tph": 53.89,
+    "debit_NH3_tph": 18.41,
+    "temp_neutralisation_C": 112.9,
+    "prod_DAP_tph": 70.11,
+    "humidite_DAP_pct": 1.28,
+    "granulometrie_OK_pct": 94.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 00:00:00",
+    "debit_H3PO4_tph": 52.7,
+    "debit_NH3_tph": 18.68,
+    "temp_neutralisation_C": 100.5,
+    "prod_DAP_tph": 67.86,
+    "humidite_DAP_pct": 1.78,
+    "granulometrie_OK_pct": 91.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 01:00:00",
+    "debit_H3PO4_tph": 46.02,
+    "debit_NH3_tph": 15.47,
+    "temp_neutralisation_C": 111.2,
+    "prod_DAP_tph": 57.33,
+    "humidite_DAP_pct": 1.46,
+    "granulometrie_OK_pct": 87.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 02:00:00",
+    "debit_H3PO4_tph": 48.3,
+    "debit_NH3_tph": 16.24,
+    "temp_neutralisation_C": 102.8,
+    "prod_DAP_tph": 61.11,
+    "humidite_DAP_pct": 1.98,
+    "granulometrie_OK_pct": 88.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 03:00:00",
+    "debit_H3PO4_tph": 46.86,
+    "debit_NH3_tph": 15.76,
+    "temp_neutralisation_C": 100.2,
+    "prod_DAP_tph": 58.33,
+    "humidite_DAP_pct": 2.3,
+    "granulometrie_OK_pct": 86.8,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 04:00:00",
+    "debit_H3PO4_tph": 48.05,
+    "debit_NH3_tph": 17.23,
+    "temp_neutralisation_C": 110.1,
+    "prod_DAP_tph": 62.69,
+    "humidite_DAP_pct": 0.69,
+    "granulometrie_OK_pct": 93.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 05:00:00",
+    "debit_H3PO4_tph": 46.28,
+    "debit_NH3_tph": 16.9,
+    "temp_neutralisation_C": 119.4,
+    "prod_DAP_tph": 58.56,
+    "humidite_DAP_pct": 0.82,
+    "granulometrie_OK_pct": 86.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 06:00:00",
+    "debit_H3PO4_tph": 48.14,
+    "debit_NH3_tph": 16.27,
+    "temp_neutralisation_C": 111.6,
+    "prod_DAP_tph": 61.72,
+    "humidite_DAP_pct": 0.66,
+    "granulometrie_OK_pct": 94.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 07:00:00",
+    "debit_H3PO4_tph": 47.83,
+    "debit_NH3_tph": 15.77,
+    "temp_neutralisation_C": 104.7,
+    "prod_DAP_tph": 60.22,
+    "humidite_DAP_pct": 2.13,
+    "granulometrie_OK_pct": 87.6,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 08:00:00",
+    "debit_H3PO4_tph": 51.05,
+    "debit_NH3_tph": 16.87,
+    "temp_neutralisation_C": 119.1,
+    "prod_DAP_tph": 64.05,
+    "humidite_DAP_pct": 1.72,
+    "granulometrie_OK_pct": 88.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 09:00:00",
+    "debit_H3PO4_tph": 53.26,
+    "debit_NH3_tph": 18.43,
+    "temp_neutralisation_C": 106.4,
+    "prod_DAP_tph": 68.53,
+    "humidite_DAP_pct": 1.32,
+    "granulometrie_OK_pct": 90.4,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 10:00:00",
+    "debit_H3PO4_tph": 51.82,
+    "debit_NH3_tph": 19.12,
+    "temp_neutralisation_C": 115.9,
+    "prod_DAP_tph": 66.62,
+    "humidite_DAP_pct": 1.48,
+    "granulometrie_OK_pct": 90.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 11:00:00",
+    "debit_H3PO4_tph": 50.24,
+    "debit_NH3_tph": 16.97,
+    "temp_neutralisation_C": 114.7,
+    "prod_DAP_tph": 63.49,
+    "humidite_DAP_pct": 1.06,
+    "granulometrie_OK_pct": 89.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 12:00:00",
+    "debit_H3PO4_tph": 53.6,
+    "debit_NH3_tph": 18.17,
+    "temp_neutralisation_C": 116.6,
+    "prod_DAP_tph": 67.94,
+    "humidite_DAP_pct": 1.15,
+    "granulometrie_OK_pct": 92.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 13:00:00",
+    "debit_H3PO4_tph": 52.05,
+    "debit_NH3_tph": 17.59,
+    "temp_neutralisation_C": 110.4,
+    "prod_DAP_tph": 65.05,
+    "humidite_DAP_pct": 1.22,
+    "granulometrie_OK_pct": 86.2,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 14:00:00",
+    "debit_H3PO4_tph": 53.67,
+    "debit_NH3_tph": 19.45,
+    "temp_neutralisation_C": 102.2,
+    "prod_DAP_tph": 68.36,
+    "humidite_DAP_pct": 2.19,
+    "granulometrie_OK_pct": 94.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 15:00:00",
+    "debit_H3PO4_tph": 45.38,
+    "debit_NH3_tph": 16.73,
+    "temp_neutralisation_C": 117.3,
+    "prod_DAP_tph": 59.36,
+    "humidite_DAP_pct": 1.45,
+    "granulometrie_OK_pct": 89.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 16:00:00",
+    "debit_H3PO4_tph": 49.39,
+    "debit_NH3_tph": 16.35,
+    "temp_neutralisation_C": 115.2,
+    "prod_DAP_tph": 61.72,
+    "humidite_DAP_pct": 1.44,
+    "granulometrie_OK_pct": 85.5,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 17:00:00",
+    "debit_H3PO4_tph": 51.11,
+    "debit_NH3_tph": 17.79,
+    "temp_neutralisation_C": 101.8,
+    "prod_DAP_tph": 64.47,
+    "humidite_DAP_pct": 1.05,
+    "granulometrie_OK_pct": 91.7,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 18:00:00",
+    "debit_H3PO4_tph": 47.54,
+    "debit_NH3_tph": 15.9,
+    "temp_neutralisation_C": 100.3,
+    "prod_DAP_tph": 61.07,
+    "humidite_DAP_pct": 0.69,
+    "granulometrie_OK_pct": 85.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 19:00:00",
+    "debit_H3PO4_tph": 48.59,
+    "debit_NH3_tph": 16.66,
+    "temp_neutralisation_C": 101.1,
+    "prod_DAP_tph": 60.57,
+    "humidite_DAP_pct": 1.31,
+    "granulometrie_OK_pct": 94.0,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 20:00:00",
+    "debit_H3PO4_tph": 54.66,
+    "debit_NH3_tph": 18.68,
+    "temp_neutralisation_C": 115.6,
+    "prod_DAP_tph": 71.22,
+    "humidite_DAP_pct": 2.03,
+    "granulometrie_OK_pct": 88.9,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 21:00:00",
+    "debit_H3PO4_tph": 47.18,
+    "debit_NH3_tph": 17.51,
+    "temp_neutralisation_C": 111.1,
+    "prod_DAP_tph": 62.54,
+    "humidite_DAP_pct": 1.97,
+    "granulometrie_OK_pct": 91.3,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 22:00:00",
+    "debit_H3PO4_tph": 47.28,
+    "debit_NH3_tph": 16.13,
+    "temp_neutralisation_C": 106.6,
+    "prod_DAP_tph": 58.54,
+    "humidite_DAP_pct": 1.82,
+    "granulometrie_OK_pct": 87.1,
+    "heures_fonctionnement": 1
+  },
+  {
+    "timestamp": "2025-08-07 23:00:00",
+    "debit_H3PO4_tph": 50.36,
+    "debit_NH3_tph": 18.34,
+    "temp_neutralisation_C": 105.9,
+    "prod_DAP_tph": 65.59,
+    "humidite_DAP_pct": 1.54,
+    "granulometrie_OK_pct": 88.9,
+    "heures_fonctionnement": 1
+  }
+]
